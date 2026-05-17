@@ -1,0 +1,145 @@
+.stylist-header {
+  display: flex;
+  align-items: center;
+  background: white;
+  padding: 30rpx;
+  border-radius: 20rpx;
+  margin-bottom: 20rpx;
+  gap: 30rpx;
+}
+
+.stylist-avatar {
+  width: 180rpx;
+  height: 180rpx;
+  border-radius: 20rpx;
+  object-fit: cover;
+}
+
+.stylist-info {
+  flex: 1;
+}
+
+.stylist-name {
+  font-size: 40rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 15rpx;
+}
+
+.stylist-meta {
+  display: flex;
+  gap: 30rpx;
+  font-size: 28rpx;
+  color: #666;
+}
+
+.card {
+  background: white;
+  border-radius: 20rpx;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+}
+
+.card-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20rpx;
+}
+
+.stylist-bio {
+  font-size: 28rpx;
+  color: #666;
+  line-height: 1.8;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15rpx;
+}
+
+.skill-item {
+  font-size: 26rpx;
+  color: #e74c3c;
+  background: #fef5f5;
+  padding: 12rpx 24rpx;
+  border-radius: 30rpx;
+}
+
+.service-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.service-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25rpx;
+  background: #f9f9f9;
+  border-radius: 16rpx;
+}
+
+.service-info {
+  flex: 1;
+}
+
+.service-name {
+  font-size: 30rpx;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 8rpx;
+}
+
+.service-desc {
+  font-size: 24rpx;
+  color: #999;
+  margin-bottom: 10rpx;
+}
+
+.service-price {
+  display: flex;
+  gap: 15rpx;
+  align-items: center;
+}
+
+.price {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #e74c3c;
+}
+
+.vip-price {
+  font-size: 24rpx;
+  color: #27ae60;
+  background: #eafaf1;
+  padding: 4rpx 12rpx;
+  border-radius: 20rpx;
+}
+
+.service-book {
+  font-size: 26rpx;
+  color: white;
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+  padding: 16rpx 30rpx;
+  border-radius: 30rpx;
+}
+
+.portfolio-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15rpx;
+}
+
+.portfolio-item {
+  width: calc(33.33% - 10rpx);
+}
+
+.portfolio-img {
+  width: 100%;
+  height: 200rpx;
+  border-radius: 12rpx;
+  object-fit: cover;
+}

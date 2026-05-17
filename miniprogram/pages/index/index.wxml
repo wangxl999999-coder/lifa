@@ -1,0 +1,64 @@
+<view class="container">
+  <view class="banner">
+    <image src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=modern%20barbershop%20interior%20salon%20banner&image_size=landscape_16_9" class="banner-img" mode="aspectFill"></image>
+    <view class="banner-text">
+      <view class="banner-title">专业造型 · 尊享服务</view>
+      <view class="banner-subtitle">预约您的专属发型师</view>
+    </view>
+  </view>
+
+  <view class="quick-actions">
+    <view class="action-item" bindtap="goToStylists">
+      <view class="action-icon">👨‍🎨</view>
+      <view class="action-text">发型师</view>
+    </view>
+    <view class="action-item" bindtap="goToBooking">
+      <view class="action-icon">📅</view>
+      <view class="action-text">立即预约</view>
+    </view>
+    <view class="action-item" bindtap="goToOrders">
+      <view class="action-icon">📋</view>
+      <view class="action-text">我的订单</view>
+    </view>
+    <view class="action-item" bindtap="goToRecharge">
+      <view class="action-icon">💳</view>
+      <view class="action-text">会员充值</view>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="section-header">
+      <view class="section-title">热门发型师</view>
+      <view class="section-more" bindtap="goToStylists">查看全部 ›</view>
+    </view>
+    <view class="stylist-cards">
+      <view class="stylist-card" wx:for="{{stylists}}" wx:key="id" bindtap="goToStylistDetail" data-id="{{item.id}}">
+        <image src="{{item.avatar}}" class="stylist-avatar" mode="aspectFill"></image>
+        <view class="stylist-info">
+          <view class="stylist-name">{{item.name}}</view>
+          <view class="stylist-skills">{{item.skills}}</view>
+          <view class="stylist-rating">⭐ {{item.rating}}</view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="section-header">
+      <view class="section-title">热门服务</view>
+    </view>
+    <view class="service-list">
+      <view class="service-item" wx:for="{{services}}" wx:key="id" bindtap="goToBooking" data-service="{{item}}">
+        <view class="service-info">
+          <view class="service-name">{{item.name}}</view>
+          <view class="service-desc">{{item.description}}</view>
+          <view class="service-price">
+            <text class="current-price">¥{{item.price}}</text>
+            <text class="vip-price" wx:if="{{item.vip_price}}">会员价 ¥{{item.vip_price}}</text>
+          </view>
+        </view>
+        <view class="service-duration">{{item.duration}}分钟</view>
+      </view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,23 @@
+<view class="container">
+  <view class="balance-header">
+    <view class="balance-label">账户余额</view>
+    <view class="balance-amount">¥{{balance}}</view>
+    <view class="recharge-btn" bindtap="goToRecharge">立即充值</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">充值记录</view>
+    <view class="record-list">
+      <view class="record-item" wx:for="{{records}}" wx:key="id">
+        <view class="record-info">
+          <view class="record-title">会员充值</view>
+          <view class="record-time">{{item.created_at}}</view>
+        </view>
+        <view class="record-amount">+¥{{item.amount}}</view>
+      </view>
+    </view>
+    <view class="empty" wx:if="{{records.length === 0}}">
+      <text>暂无充值记录</text>
+    </view>
+  </view>
+</view>

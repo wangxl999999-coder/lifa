@@ -1,0 +1,142 @@
+.current-balance {
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+  border-radius: 20rpx;
+  padding: 40rpx;
+  text-align: center;
+  color: white;
+  margin-bottom: 20rpx;
+}
+
+.balance-label {
+  font-size: 28rpx;
+  opacity: 0.9;
+  margin-bottom: 10rpx;
+}
+
+.balance-amount {
+  font-size: 56rpx;
+  font-weight: bold;
+}
+
+.card {
+  background: white;
+  border-radius: 20rpx;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+}
+
+.card-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 25rpx;
+}
+
+.amount-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15rpx;
+}
+
+.amount-item {
+  width: calc(50% - 8rpx);
+  padding: 25rpx;
+  background: #f9f9f9;
+  border-radius: 16rpx;
+  text-align: center;
+  border: 2rpx solid transparent;
+}
+
+.amount-item.active {
+  border-color: #e74c3c;
+  background: #fef5f5;
+}
+
+.amount-value {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 5rpx;
+}
+
+.amount-gift {
+  font-size: 24rpx;
+  color: #e74c3c;
+}
+
+.custom-amount {
+  display: flex;
+  align-items: center;
+  background: #f9f9f9;
+  border-radius: 16rpx;
+  padding: 20rpx 30rpx;
+}
+
+.currency {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #e74c3c;
+  margin-right: 10rpx;
+}
+
+.amount-input {
+  flex: 1;
+  font-size: 36rpx;
+  font-weight: bold;
+}
+
+.privilege-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.privilege-item {
+  display: flex;
+  align-items: center;
+  gap: 15rpx;
+  font-size: 28rpx;
+  color: #666;
+}
+
+.privilege-icon {
+  width: 40rpx;
+  height: 40rpx;
+  background: #27ae60;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24rpx;
+}
+
+.pay-section {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: white;
+  padding: 20rpx 30rpx;
+  padding-bottom: calc(20rpx + env(safe-area-inset-bottom));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 -4rpx 12rpx rgba(0,0,0,0.08);
+}
+
+.pay-info {
+  font-size: 28rpx;
+  color: #666;
+}
+
+.pay-amount {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #e74c3c;
+}
+
+.pay-section .btn-primary {
+  width: 250rpx;
+  padding: 20rpx;
+}

@@ -1,0 +1,50 @@
+<view class="container">
+  <view class="stylist-header">
+    <image src="{{stylist.avatar}}" class="stylist-avatar" mode="aspectFill"></image>
+    <view class="stylist-info">
+      <view class="stylist-name">{{stylist.name}}</view>
+      <view class="stylist-meta">
+        <text>⭐ {{stylist.rating}}</text>
+        <text>从业{{stylist.experience}}年</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">个人简介</view>
+    <view class="stylist-bio">{{stylist.bio}}</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">擅长领域</view>
+    <view class="skills">
+      <text class="skill-item" wx:for="{{stylist.skills ? stylist.skills.split('、') : []}}" wx:key="*this">{{item}}</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">服务项目</view>
+    <view class="service-list">
+      <view class="service-item" wx:for="{{stylist.services}}" wx:key="id" bindtap="selectService" data-service="{{item}}">
+        <view class="service-info">
+          <view class="service-name">{{item.name}}</view>
+          <view class="service-desc">{{item.description}}</view>
+          <view class="service-price">
+            <text class="price">¥{{item.price}}</text>
+            <text class="vip-price" wx:if="{{item.vip_price}}">会员价 ¥{{item.vip_price}}</text>
+          </view>
+        </view>
+        <view class="service-book">预约</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="card" wx:if="{{stylist.portfolios && stylist.portfolios.length > 0}}">
+    <view class="card-title">作品案例</view>
+    <view class="portfolio-grid">
+      <view class="portfolio-item" wx:for="{{stylist.portfolios}}" wx:key="id">
+        <image src="{{item.image || 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=hairstyle%20portfolio%20work&image_size=square_hd'}}" class="portfolio-img" mode="aspectFill"></image>
+      </view>
+    </view>
+  </view>
+</view>

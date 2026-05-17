@@ -1,0 +1,44 @@
+<view class="container">
+  <view class="user-header">
+    <image src="{{userInfo.avatar || 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=user%20avatar&image_size=square'}}" class="user-avatar" mode="aspectFill"></image>
+    <view class="user-info">
+      <view class="user-name">{{userInfo.nickname || '微信用户'}}</view>
+      <view class="vip-tag" wx:if="{{userInfo.is_vip}}">VIP会员</view>
+    </view>
+  </view>
+
+  <view class="balance-card" bindtap="goToWallet">
+    <view class="balance-info">
+      <view class="balance-label">账户余额</view>
+      <view class="balance-amount">¥{{userInfo.balance || 0}}</view>
+    </view>
+    <view class="balance-go">›</view>
+  </view>
+
+  <view class="menu-card">
+    <view class="menu-item" bindtap="goToOrders">
+      <view class="menu-icon">📋</view>
+      <view class="menu-text">我的订单</view>
+      <view class="menu-arrow">›</view>
+    </view>
+    <view class="menu-item" bindtap="goToRecharge">
+      <view class="menu-icon">💳</view>
+      <view class="menu-text">会员充值</view>
+      <view class="menu-arrow">›</view>
+    </view>
+    <view class="menu-item" bindtap="goToWallet">
+      <view class="menu-icon">💰</view>
+      <view class="menu-text">充值记录</view>
+      <view class="menu-arrow">›</view>
+    </view>
+    <view class="menu-item" bindtap="editProfile">
+      <view class="menu-icon">⚙️</view>
+      <view class="menu-text">个人信息</view>
+      <view class="menu-arrow">›</view>
+    </view>
+  </view>
+
+  <view class="btn-logout" bindtap="logout" wx:if="{{userInfo.nickname}}">
+    退出登录
+  </view>
+</view>

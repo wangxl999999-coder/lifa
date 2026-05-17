@@ -1,0 +1,19 @@
+<view class="container">
+  <view class="logo-section">
+    <view class="logo">💈</view>
+    <view class="app-name">理发店预约</view>
+    <view class="app-desc">专业造型 · 尊享服务</view>
+  </view>
+
+  <view class="login-btn" bindtap="doLogin">
+    <text class="wechat-icon">👤</text>
+    <text>微信一键登录</text>
+  </view>
+
+  <view class="agreement">
+    登录即表示同意
+    <text class="link">《用户协议》</text>
+    和
+    <text class="link">《隐私政策》</text>
+  </view>
+</view>

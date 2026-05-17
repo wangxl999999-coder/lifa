@@ -1,0 +1,30 @@
+<view class="container">
+  <view class="search-bar">
+    <view class="search-input">
+      <text>🔍</text>
+      <input placeholder="搜索发型师..." value="{{searchKeyword}}" bindinput="onSearchInput" />
+    </view>
+  </view>
+
+  <view class="stylist-list">
+    <view class="stylist-item" wx:for="{{stylists}}" wx:key="id" bindtap="goToDetail" data-id="{{item.id}}">
+      <image src="{{item.avatar}}" class="stylist-avatar" mode="aspectFill"></image>
+      <view class="stylist-content">
+        <view class="stylist-header">
+          <view class="stylist-name">{{item.name}}</view>
+          <view class="stylist-rating">⭐ {{item.rating}}</view>
+        </view>
+        <view class="stylist-experience">从业{{item.experience}}年</view>
+        <view class="stylist-bio">{{item.bio}}</view>
+        <view class="stylist-skills">
+          <text class="skill-tag" wx:for="{{item.skills.split('、')}}" wx:key="*this" wx:for-item="skill">{{skill}}</text>
+        </view>
+      </view>
+      <view class="go-icon">›</view>
+    </view>
+  </view>
+
+  <view class="empty" wx:if="{{stylists.length === 0}}">
+    <text>暂无数据</text>
+  </view>
+</view>

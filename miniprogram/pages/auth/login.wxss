@@ -1,0 +1,53 @@
+.container {
+  padding: 100rpx 40rpx;
+}
+
+.logo-section {
+  text-align: center;
+  margin-bottom: 100rpx;
+}
+
+.logo {
+  font-size: 120rpx;
+  margin-bottom: 30rpx;
+}
+
+.app-name {
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 15rpx;
+}
+
+.app-desc {
+  font-size: 28rpx;
+  color: #999;
+}
+
+.login-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15rpx;
+  background: #07c160;
+  color: white;
+  padding: 30rpx;
+  border-radius: 50rpx;
+  font-size: 32rpx;
+  margin-bottom: 40rpx;
+}
+
+.wechat-icon {
+  font-size: 36rpx;
+}
+
+.agreement {
+  text-align: center;
+  font-size: 24rpx;
+  color: #999;
+  line-height: 1.6;
+}
+
+.link {
+  color: #e74c3c;
+}
